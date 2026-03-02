@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Služby — Hotel Wilhelm ★★★</title>
+  <meta name="description" content="Služby Hotelu Wilhelm: recepce 24/7, finská sauna, snídaně, Wi-Fi, výtah, platba kartou a další.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader"><div class="loader-spinner"></div><div class="loader-text">Hotel Wilhelm</div></div>
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+  <!-- Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ===== Header ===== -->
+  <header class="header header-dark">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo1.png" alt="Hotel Wilhelm" class="logo-img">
+        <div class="logo-text">Hotel Wilhelm<small>★★★ Praha 6</small></div>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav_home">Úvod</a>
+        <a href="pokoje.html" data-i18n="nav_rooms">Pokoje</a>
+        <a href="sluzby.html" class="active" data-i18n="nav_services">Služby</a>
+        <a href="galerie.html" data-i18n="nav_gallery">Galerie</a>
+        <a href="kontakt.html" data-i18n="nav_contact">Kontakt</a>
+      </nav>
+      <div class="lang-switcher">
+        <button class="lang-switcher-toggle">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>
+          <span class="lang-current-label">CS</span>
+          <svg viewBox="0 0 24 24" width="12" height="12"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+        </button>
+        <div class="lang-dropdown">
+          <button class="lang-switch-btn active" data-lang="cs">🇨🇿 Čeština</button>
+          <button class="lang-switch-btn" data-lang="en">🇬🇧 English</button>
+          <button class="lang-switch-btn" data-lang="de">🇩🇪 Deutsch</button>
+          <button class="lang-switch-btn" data-lang="ru">🇷🇺 Русский</button>
+          <button class="lang-switch-btn" data-lang="it">🇮🇹 Italiano</button>
+        </div>
+      </div>
+      <a href="https://booking.previo.cz/index/step-1/?hotId=8629&currency=CZK&lang=cs" target="_blank" class="btn-cta-header" data-i18n="nav_reserve">Rezervace</a>
+      <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" data-i18n="nav_home">Úvod</a>
+    <a href="pokoje.html" data-i18n="nav_rooms">Pokoje</a>
+    <a href="sluzby.html" data-i18n="nav_services">Služby</a>
+    <a href="galerie.html" data-i18n="nav_gallery">Galerie</a>
+    <a href="kontakt.html" data-i18n="nav_contact">Kontakt</a>
+    <div class="mobile-lang-switcher">
+      <button class="lang-switch-btn active" data-lang="cs">🇨🇿 CZ</button>
+      <button class="lang-switch-btn" data-lang="en">🇬🇧 EN</button>
+      <button class="lang-switch-btn" data-lang="de">🇩🇪 DE</button>
+      <button class="lang-switch-btn" data-lang="ru">🇷🇺 RU</button>
+      <button class="lang-switch-btn" data-lang="it">🇮🇹 IT</button>
+    </div>
+  </div>
+
+  <!-- ===== Page Hero ===== -->
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="img/gal-img5-big.png" alt="Služby Hotel Wilhelm"></div>
+    <div class="page-hero-content">
+      <h1 data-i18n="sluzby_hero_title">Naše <em>služby</em></h1>
+      <p data-i18n="sluzby_hero_desc">O váš komfort se postaráme od příjezdu až po odjezd.</p>
+    </div>
+  </section>
+
+  <!-- ===== Services Grid ===== -->
+  <section class="section" style="position:relative;overflow:hidden">
+    <div class="deco-blob deco-blob-2"></div>
+    <div class="deco-dots" style="top:5%;left:3%"></div>
+    <div class="container">
+      <div class="sh sh-center reveal">
+        <span class="sh-tag" data-i18n="sluzby_grid_tag">Přehled služeb</span>
+        <h2 data-i18n="sluzby_grid_title">Vše pro váš komfort</h2>
+        <div class="sh-divider"></div>
+      </div>
+      <div class="services-grid services-grid-full">
+        <div class="svc-card reveal delay-1"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div><h3 data-i18n="svc1_name">Recepce 24/7</h3><p data-i18n="sluzby_reception_desc">Naše vícejazyčná recepce je vám k dispozici 24 hodin denně, 7 dní v týdnu. Rádi vám pomůžeme s čímkoli – od informací o okolí po objednání taxi.</p></div>
+        <div class="svc-card reveal delay-2"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg></div><h3 data-i18n="svc2_name">Bezplatné Wi-Fi</h3><p data-i18n="sluzby_wifi_desc">Vysokorychlostní bezdrátový internet je k dispozici ve všech pokojích i společných prostorách hotelu zcela zdarma.</p></div>
+        <div class="svc-card reveal delay-3"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53l-.13-.27L6.16 6l-.95-2-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg></div><h3 data-i18n="svc4_name">Snídaně</h3><p data-i18n="sluzby_breakfast_desc">Bohatá snídaně formou bufetu podávaná denně od 7:00 do 9:30. Výběr pečiva, uzenin, sýrů, cereálií, ovoce, kávy a čaje.</p></div>
+        <div class="svc-card reveal delay-4"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M11 21h-1l1-7H7.5c-.88 0-.33-.75-.31-.78C8.48 10.94 10.42 7.54 13.01 3h1l-1 7h3.51c.4 0 .62.19.4.66C12.97 17.55 11 21 11 21z"/></svg></div><h3 data-i18n="svc3_name">Finská sauna</h3><p data-i18n="sluzby_sauna_desc">Relaxujte v naší finské sauně po náročném dni. Sauna je k dispozici za 500 Kč/hodinu po předchozí rezervaci na recepci.</p></div>
+        <div class="svc-card reveal delay-5"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-7-2h2V7h-4v2h2z"/></svg></div><h3 data-i18n="svc5_name">Výtah</h3><p data-i18n="sluzby_elevator_desc">Pohodlný přístup do všech pater hotelu výtahem. Bezbariérový přístup pro hosty s omezenou pohyblivostí.</p></div>
+        <div class="svc-card reveal delay-6"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg></div><h3 data-i18n="svc6_name">Platba kartou</h3><p data-i18n="sluzby_card_desc">Přijímáme všechny běžné platební karty – Visa, Mastercard i Maestro. Platbu je možné provést i převodem.</p></div>
+        <div class="svc-card reveal delay-1"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div><h3 data-i18n="sluzby_parking_name">Parkování</h3><p data-i18n="sluzby_parking_desc">Parkování v areálu hotelu zdarma dle dostupnosti. Na vyžádání zajistíme i kryté parkování.</p></div>
+        <div class="svc-card reveal delay-2"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg></div><h3 data-i18n="sluzby_guide_name">Průvodce & výlety</h3><p data-i18n="sluzby_guide_desc">Na přání zajistíme průvodce po Praze i výlety do okolí. Informujte se na recepci o možnostech.</p></div>
+        <div class="svc-card reveal delay-3"><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 1C5.9 1 1 5.9 1 12s4.9 11 11 11 11-4.9 11-11S18.1 1 12 1zm0 20c-5 0-9-4-9-9s4-9 9-9 9 4 9 9-4 9-9 9zm-1-3.5v-1H9.5c-.3 0-.5.2-.5.5s.2.5.5.5H11v1h2v-1h.5c.8 0 1.5-.7 1.5-1.5 0-.6-.3-1.1-.8-1.3l-2.9-1.2c-.2-.1-.3-.3-.3-.5 0-.3.2-.5.5-.5h2c.3 0 .5.2.5.5h2c0-1.1-.7-2-1.7-2.4V10H13v1h-1.5c-.8 0-1.5.7-1.5 1.5 0 .6.3 1.1.8 1.3l2.9 1.2c.2.1.3.3.3.5 0 .3-.2.5-.5.5H11z"/></svg></div><h3 data-i18n="sluzby_exchange_name">Směnárna</h3><p data-i18n="sluzby_exchange_desc">Na recepci je možné směnit hlavní světové měny za výhodný kurz.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sauna Section ===== -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="split-section reveal">
+        <div class="split-img">
+          <img src="img/gal-img11-big.png" alt="Finská sauna">
+          <div class="split-img-side">
+            <img src="img/gal-img12-big.png" alt="Sauna detail">
+            <img src="img/gal-img6-big.png" alt="Odpočívárna">
+          </div>
+        </div>
+        <div class="split-content">
+          <span class="sh-tag" data-i18n="sluzby_sauna_tag">Wellness</span>
+          <h2 data-i18n="sluzby_sauna_title">Finská sauna</h2>
+          <div class="sh-divider"></div>
+          <p data-i18n="sluzby_sauna_text1">Po celodenním poznávání Prahy si dopřejte odpočinek v naší finské sauně. Sauna pojme až 4 osoby a je ideální pro relaxaci po namáhavém dni.</p>
+          <p data-i18n="sluzby_sauna_text2">Rezervace na recepci. Cena 500 Kč/hodina. Ručníky a prostěradla jsou k dispozici zdarma.</p>
+          <a href="kontakt.html" class="btn btn-fill" data-i18n="sluzby_sauna_btn">Rezervovat saunu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Transport ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="sh sh-center reveal">
+        <span class="sh-tag" data-i18n="sluzby_transport_tag">Doprava</span>
+        <h2 data-i18n="sluzby_transport_title">Jak se k nám dostanete</h2>
+        <div class="sh-divider"></div>
+      </div>
+      <div class="transport-grid">
+        <div class="transport-card reveal delay-1">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M4 16c0 .88.39 1.67 1 2.22V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h8v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4v10zm3.5 1c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm9 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm1.5-6H6V6h12v5z"/></svg></div>
+          <h4 data-i18n="sluzby_tram_name">Tramvají</h4>
+          <p data-i18n="sluzby_tram_desc">Zastávka Drinopol (tramvaj č. 22, 25) – 2 minuty chůze od hotelu. Přímé spojení do centra.</p>
+        </div>
+        <div class="transport-card reveal delay-2">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M12 2c-4 0-8 .5-8 4v9.5C4 17.43 5.57 19 7.5 19L6 20.5v.5h12v-.5L16.5 19c1.93 0 3.5-1.57 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm3.5-6H6V6h5v5zm2 0V6h5v5h-5zm3.5 6c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg></div>
+          <h4 data-i18n="sluzby_metro_name">Metrem</h4>
+          <p data-i18n="sluzby_metro_desc">Stanice Malostranská (linka A) – 10 minut tramvají. Přestup na všechny linky metra.</p>
+        </div>
+        <div class="transport-card reveal delay-3">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div>
+          <h4 data-i18n="sluzby_car_name">Autem</h4>
+          <p data-i18n="sluzby_car_desc">Parkování u hotelu zdarma. GPS: 50.0823N, 14.3722E. Z dálnice D5 exit Praha – Motol.</p>
+        </div>
+        <div class="transport-card reveal delay-4">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></div>
+          <h4 data-i18n="sluzby_airport_name">Z letiště</h4>
+          <p data-i18n="sluzby_airport_desc">Letiště Václava Havla – 15 minut autem. Na přání zajistíme transfer z/na letiště.</p>
+        </div>
+        <div class="transport-card reveal delay-5">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M13.49 5.48c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-3.6 13.9l1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3c1.3 1.5 3.3 2.5 5.5 2.5v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1-.3 0-.5.1-.8.1l-5.2 2.2v4.7h2v-3.4l1.8-.7-1.6 8.1-4.9-1-.4 2 7 1.4z"/></svg></div>
+          <h4 data-i18n="sluzby_walk_name">Pěšky</h4>
+          <p data-i18n="sluzby_walk_desc">Břevnovský klášter 5 min, Petřín 20 min, Pražský hrad 25 min pěšky z hotelu.</p>
+        </div>
+        <div class="transport-card reveal delay-6">
+          <div class="transport-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div>
+          <h4 data-i18n="sluzby_taxi_name">Taxi / Transfer</h4>
+          <p data-i18n="sluzby_taxi_desc">Na přání objednáme taxi nebo zajistíme transfery z/na letiště či nádraží.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-bg"><img src="img/big-image.jpg" alt="Hotel Wilhelm"></div>
+    <div class="cta-content reveal">
+      <h2 data-i18n="cta_title">Připraveni na pobyt v Praze?</h2>
+      <p data-i18n="cta_desc">Zarezervujte si pokoj přímo a získejte nejlepší cenu. Těšíme se na vaši návštěvu.</p>
+      <div class="cta-btns">
+        <a href="https://booking.previo.cz/index/step-1/?hotId=8629&currency=CZK&lang=cs" target="_blank" class="btn btn-fill" data-i18n="cta_btn1">Rezervovat nyní</a>
+        <a href="tel:+420777859002" class="btn btn-outline-light" data-i18n="cta_btn2">Zavolat nám</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="img/logo1.png" alt="Hotel Wilhelm" class="footer-logo-img">
+          <div class="logo-text">Hotel Wilhelm<small>★★★ Praha 6 – Břevnov</small></div>
+        </div>
+        <p data-i18n="footer_desc">Rodinný tříhvězdičkový hotel v klidné čtvrti Břevnov.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer_nav">Navigace</h4><ul><li><a href="index.html" data-i18n="nav_home">Úvod</a></li><li><a href="pokoje.html">Pokoje & ceník</a></li><li><a href="sluzby.html" data-i18n="nav_services">Služby</a></li><li><a href="galerie.html" data-i18n="nav_gallery">Galerie</a></li><li><a href="kontakt.html" data-i18n="nav_contact">Kontakt</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_services">Služby</h4><ul><li><a href="sluzby.html">Recepce 24/7</a></li><li><a href="sluzby.html">Finská sauna</a></li><li><a href="sluzby.html">Wi-Fi zdarma</a></li><li><a href="sluzby.html">Snídaně</a></li><li><a href="sluzby.html">Výtah</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_contact">Kontakt</h4>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg><div class="text"><strong>Adresa</strong>Hošťálkova 499/4, Praha 6</div></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><div class="text"><strong>Telefon</strong><a href="tel:+420777859002">+420 777 859 002</a></div></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><div class="text"><strong>E-mail</strong><a href="mailto:info@hotelwilhelm.cz">info@hotelwilhelm.cz</a></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Hotel Wilhelm ★★★ • IČO: 284 84 878</p></div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Zpět nahoru"><svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg></button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

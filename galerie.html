@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie — Hotel Wilhelm ★★★</title>
+  <meta name="description" content="Fotogalerie Hotelu Wilhelm – pokoje, společné prostory, sauna, exteriér a okolí.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader"><div class="loader-spinner"></div><div class="loader-text">Hotel Wilhelm</div></div>
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+  <!-- Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ===== Header ===== -->
+  <header class="header header-dark">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo1.png" alt="Hotel Wilhelm" class="logo-img">
+        <div class="logo-text">Hotel Wilhelm<small>★★★ Praha 6</small></div>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-i18n="nav_home">Úvod</a>
+        <a href="pokoje.html" data-i18n="nav_rooms">Pokoje</a>
+        <a href="sluzby.html" data-i18n="nav_services">Služby</a>
+        <a href="galerie.html" class="active" data-i18n="nav_gallery">Galerie</a>
+        <a href="kontakt.html" data-i18n="nav_contact">Kontakt</a>
+      </nav>
+      <div class="lang-switcher">
+        <button class="lang-switcher-toggle">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>
+          <span class="lang-current-label">CS</span>
+          <svg viewBox="0 0 24 24" width="12" height="12"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+        </button>
+        <div class="lang-dropdown">
+          <button class="lang-switch-btn active" data-lang="cs">🇨🇿 Čeština</button>
+          <button class="lang-switch-btn" data-lang="en">🇬🇧 English</button>
+          <button class="lang-switch-btn" data-lang="de">🇩🇪 Deutsch</button>
+          <button class="lang-switch-btn" data-lang="ru">🇷🇺 Русский</button>
+          <button class="lang-switch-btn" data-lang="it">🇮🇹 Italiano</button>
+        </div>
+      </div>
+      <a href="https://booking.previo.cz/index/step-1/?hotId=8629&currency=CZK&lang=cs" target="_blank" class="btn-cta-header" data-i18n="nav_reserve">Rezervace</a>
+      <div class="hamburger" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="index.html" data-i18n="nav_home">Úvod</a>
+    <a href="pokoje.html" data-i18n="nav_rooms">Pokoje</a>
+    <a href="sluzby.html" data-i18n="nav_services">Služby</a>
+    <a href="galerie.html" data-i18n="nav_gallery">Galerie</a>
+    <a href="kontakt.html" data-i18n="nav_contact">Kontakt</a>
+    <div class="mobile-lang-switcher">
+      <button class="lang-switch-btn active" data-lang="cs">🇨🇿 CZ</button>
+      <button class="lang-switch-btn" data-lang="en">🇬🇧 EN</button>
+      <button class="lang-switch-btn" data-lang="de">🇩🇪 DE</button>
+      <button class="lang-switch-btn" data-lang="ru">🇷🇺 RU</button>
+      <button class="lang-switch-btn" data-lang="it">🇮🇹 IT</button>
+    </div>
+  </div>
+
+  <!-- ===== Page Hero ===== -->
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="img/big-image.jpg" alt="Hotel Wilhelm"></div>
+    <div class="page-hero-content">
+      <h1 data-i18n="galerie_hero_title">Foto <em>galerie</em></h1>
+      <p data-i18n="galerie_hero_desc">Prohlédněte si naše pokoje, společné prostory i okolí hotelu.</p>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section class="section" style="position:relative;overflow:hidden">
+    <div class="deco-blob deco-blob-1"></div>
+    <div class="deco-dots" style="top:10%;right:3%"></div>
+    <div class="deco-ring" style="bottom:8%;left:2%"></div>
+    <div class="container">
+      <div class="sh sh-center reveal">
+        <span class="sh-tag" data-i18n="galerie_tag">Fotografie</span>
+        <h2 data-i18n="galerie_title">Nahlédněte dovnitř</h2>
+        <div class="sh-divider"></div>
+      </div>
+
+      <div class="gallery-filters reveal">
+        <button class="gallery-filter active" data-filter="all" data-i18n="galerie_filter_all">Vše</button>
+        <button class="gallery-filter" data-filter="pokoje" data-i18n="galerie_filter_rooms">Pokoje</button>
+        <button class="gallery-filter" data-filter="spolecne" data-i18n="galerie_filter_common">Společné prostory</button>
+        <button class="gallery-filter" data-filter="exterior" data-i18n="galerie_filter_exterior">Exteriér</button>
+        <button class="gallery-filter" data-filter="okoli" data-i18n="galerie_filter_surroundings">Okolí</button>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Pokoje: img 1-4 -->
+        <div class="gallery-item reveal" data-category="pokoje">
+          <img src="img/gal-img1.png" alt="Dvoulůžkový pokoj" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Dvoulůžkový pokoj</span>
+            <button class="gallery-zoom" data-full="img/gal-img1-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="pokoje">
+          <img src="img/gal-img2.png" alt="Třílůžkový pokoj" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Třílůžkový pokoj</span>
+            <button class="gallery-zoom" data-full="img/gal-img2-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="pokoje">
+          <img src="img/gal-img3.png" alt="Jednolůžkový pokoj" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Jednolůžkový pokoj</span>
+            <button class="gallery-zoom" data-full="img/gal-img3-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="pokoje">
+          <img src="img/gal-img4.png" alt="Detail pokoje" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Detail pokoje</span>
+            <button class="gallery-zoom" data-full="img/gal-img4-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Společné prostory: img 5-8, 11-12 -->
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img5.png" alt="Recepce" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Recepce</span>
+            <button class="gallery-zoom" data-full="img/gal-img5-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img6.png" alt="Společné prostory" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Společné prostory</span>
+            <button class="gallery-zoom" data-full="img/gal-img6-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img7.png" alt="Jídelna" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Jídelna</span>
+            <button class="gallery-zoom" data-full="img/gal-img7-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img8.png" alt="Chodba" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Chodba</span>
+            <button class="gallery-zoom" data-full="img/gal-img8-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img11.png" alt="Finská sauna" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Finská sauna</span>
+            <button class="gallery-zoom" data-full="img/gal-img11-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="spolecne">
+          <img src="img/gal-img12.png" alt="Sauna detail" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Sauna detail</span>
+            <button class="gallery-zoom" data-full="img/gal-img12-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Exteriér: img 9-10 -->
+        <div class="gallery-item reveal" data-category="exterior">
+          <img src="img/gal-img9.png" alt="Budova hotelu" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Budova hotelu</span>
+            <button class="gallery-zoom" data-full="img/gal-img9-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="exterior">
+          <img src="img/gal-img10.png" alt="Vstup do hotelu" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Vstup do hotelu</span>
+            <button class="gallery-zoom" data-full="img/gal-img10-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Okolí: img 13-16 -->
+        <div class="gallery-item reveal" data-category="okoli">
+          <img src="img/gal-img13.png" alt="Okolí hotelu" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Okolí hotelu</span>
+            <button class="gallery-zoom" data-full="img/gal-img13-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="okoli">
+          <img src="img/gal-img14.png" alt="Břevnovský klášter" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Břevnovský klášter</span>
+            <button class="gallery-zoom" data-full="img/gal-img14-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="okoli">
+          <img src="img/gal-img15.png" alt="Praha – Pražský hrad" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Pražský hrad</span>
+            <button class="gallery-zoom" data-full="img/gal-img15-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-category="okoli">
+          <img src="img/gal-img16.png" alt="Petřín" loading="lazy">
+          <div class="gallery-item-overlay">
+            <span>Petřín</span>
+            <button class="gallery-zoom" data-full="img/gal-img16-big.png" aria-label="Zvětšit"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM12 10h-2.5V12.5h-1V10H6V9h2.5V6.5h1V9H12v1z"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-bg"><img src="img/big-image.jpg" alt="Hotel Wilhelm"></div>
+    <div class="cta-content reveal">
+      <h2 data-i18n="cta_title">Připraveni na pobyt v Praze?</h2>
+      <p data-i18n="cta_desc">Zarezervujte si pokoj přímo a získejte nejlepší cenu. Těšíme se na vaši návštěvu.</p>
+      <div class="cta-btns">
+        <a href="https://booking.previo.cz/index/step-1/?hotId=8629&currency=CZK&lang=cs" target="_blank" class="btn btn-fill" data-i18n="cta_btn1">Rezervovat nyní</a>
+        <a href="tel:+420777859002" class="btn btn-outline-light" data-i18n="cta_btn2">Zavolat nám</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="img/logo1.png" alt="Hotel Wilhelm" class="footer-logo-img">
+          <div class="logo-text">Hotel Wilhelm<small>★★★ Praha 6 – Břevnov</small></div>
+        </div>
+        <p data-i18n="footer_desc">Rodinný tříhvězdičkový hotel v klidné čtvrti Břevnov.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4 data-i18n="footer_nav">Navigace</h4><ul><li><a href="index.html" data-i18n="nav_home">Úvod</a></li><li><a href="pokoje.html">Pokoje & ceník</a></li><li><a href="sluzby.html" data-i18n="nav_services">Služby</a></li><li><a href="galerie.html" data-i18n="nav_gallery">Galerie</a></li><li><a href="kontakt.html" data-i18n="nav_contact">Kontakt</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_services">Služby</h4><ul><li><a href="sluzby.html">Recepce 24/7</a></li><li><a href="sluzby.html">Finská sauna</a></li><li><a href="sluzby.html">Wi-Fi zdarma</a></li><li><a href="sluzby.html">Snídaně</a></li><li><a href="sluzby.html">Výtah</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_contact">Kontakt</h4>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg><div class="text"><strong>Adresa</strong>Hošťálkova 499/4, Praha 6</div></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><div class="text"><strong>Telefon</strong><a href="tel:+420777859002">+420 777 859 002</a></div></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><div class="text"><strong>E-mail</strong><a href="mailto:info@hotelwilhelm.cz">info@hotelwilhelm.cz</a></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Hotel Wilhelm ★★★ • IČO: 284 84 878</p></div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Zpět nahoru"><svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg></button>
+
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Zavřít">&times;</button>
+    <button class="lightbox-prev" aria-label="Předchozí">&#8249;</button>
+    <button class="lightbox-next" aria-label="Další">&#8250;</button>
+    <img class="lightbox-img" src="" alt="">
+    <div class="lightbox-caption"></div>
+    <div class="lightbox-counter"></div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
